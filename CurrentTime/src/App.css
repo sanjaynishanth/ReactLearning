@@ -1,0 +1,6 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
+
+/* Optional: Apply as default font for body or specific class */
+body {
+  font-family: 'poppins', sans-serif;
+}
